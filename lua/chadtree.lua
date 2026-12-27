@@ -225,5 +225,6 @@ chad.lsp_ensure_capabilities = function(cfg)
   return new
 end
 
-chad.Noop()
+-- Plugin managers can set chadtree_settings just after sourcing the plugin.
+vim.schedule(chad.Noop)
 return chad
